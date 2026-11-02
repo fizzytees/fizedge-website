@@ -1089,6 +1089,17 @@ mark.hit{background:#FFE7CC;color:inherit;padding:0 2px;border-radius:2px}
 @media (max-width:1080px){.team-stage{grid-template-columns:minmax(0,1fr);padding:36px 24px;gap:28px}}
 @media (max-width:600px){.team-stage{margin-left:-16px;margin-right:-16px;padding:28px 16px}.cp-word .cp-logo{width:min(320px,100%)}}
 
+
+/* ===== home proof: one file, any product ===== */
+.tee .prod{opacity:0;animation:prodcycle 16s infinite}
+.tee .prod.p2{animation-delay:4s}.tee .prod.p3{animation-delay:8s}.tee .prod.p4{animation-delay:12s}
+@keyframes prodcycle{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:none}22%{opacity:1;transform:none}26%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+.tee .prod{transform-box:fill-box;transform-origin:center}
+.prod-labels{position:relative;display:inline-block;min-width:190px;height:16px}
+.prod-labels b{position:absolute;left:0;top:0;white-space:nowrap;font-weight:500;color:var(--ink);opacity:0;animation:prodcycle 16s infinite}
+.prod-labels b:nth-child(2){animation-delay:4s}.prod-labels b:nth-child(3){animation-delay:8s}.prod-labels b:nth-child(4){animation-delay:12s}
+@media (prefers-reduced-motion:reduce){.tee .prod,.prod-labels b{animation:none}.tee .prod.p1,.prod-labels b:first-child{opacity:1}}
+
 /* ---------- motion ---------- */
 @supports (animation-timeline: view()){
   .reveal{animation:rv linear both;animation-timeline:view();animation-range:entry 5% entry 70%}
