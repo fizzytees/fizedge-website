@@ -8,8 +8,8 @@
 */
 window.FIZEDGE_CONFIG = {
   coolprez: {
-    status: 'in-development',
-    storeUrl: ''            // e.g. 'https://coolprez.com' — required when status is 'live'
+    status: 'live',
+    storeUrl: 'https://coolprez.com'   // the Coolprez store (1 Dec 2026)
   },
   // Formspree form that receives contact + launch-list messages (from the old site)
   formEndpoint: 'https://formspree.io/f/mgollpej'

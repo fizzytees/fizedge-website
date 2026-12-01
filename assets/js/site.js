@@ -42,11 +42,11 @@
       pageLine: 'Coolprez is coming soon. Leave your email and we will tell you the moment it opens.'
     },
     'live': {
-      chip: 'Now open', cta: 'Shop Coolprez', href: cp.storeUrl || (base + 'brands/coolprez/'),
-      sticker: 'Coolprez ✦ now open ✦ coolprez ✦ now open ✦ ',
-      line: 'The Coolprez store is open. Custom tees for you, your event or your business.',
-      pageCta: 'Shop Coolprez', pageHref: cp.storeUrl || '#launch', title: 'Now open.',
-      pageLine: 'Custom tees for you, your event or your business.'
+      chip: 'Now online', cta: 'Visit coolprez.com', href: cp.storeUrl || (base + 'brands/coolprez/'),
+      sticker: 'Coolprez ✦ coolprez.com ✦ coolprez ✦ coolprez.com ✦ ',
+      line: 'Coolprez is online at coolprez.com: custom tees, hoodies and printed merch for you, your event or your business.',
+      pageCta: 'Visit coolprez.com', pageHref: cp.storeUrl || '#launch', title: 'Now online.',
+      pageLine: 'Browse every design and product at coolprez.com.'
     }
   };
   var s = states[cp.status] || states['in-development'];
