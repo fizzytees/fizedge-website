@@ -1253,3 +1253,4 @@ a.way-alt{color:var(--ink)}
 .cat-chips li{padding:8px 14px;border:1.5px solid var(--rule-strong);border-radius:999px;font-size:14px;color:var(--graphite)}
 .price-alt{color:var(--graphite);font-size:15px}
 .price-note{margin-top:24px;color:var(--graphite);max-width:70ch}
+.price-title{font-size:26px;line-height:1.1}
