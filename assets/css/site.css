@@ -1215,3 +1215,25 @@ mark.hit{background:#FFE7CC;color:inherit;padding:0 2px;border-radius:2px}
   .brand img{width:34px;height:34px}
 }
 .shake{animation:shake .4s ease both}
+
+/* ---------- contact: two ways to reach us (2 Dec 2026) ---------- */
+.contact-ways{padding-bottom:0}
+.ways-head{display:grid;gap:10px;margin-bottom:28px}
+.ways-head h2{font-size:clamp(30px,3.4vw,44px)}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.way-card{display:grid;grid-template-rows:auto auto auto 1fr auto;gap:14px;padding:30px;border:1.5px solid var(--ink);background:#fff;border-radius:2px}
+.way-card h3{font-size:clamp(24px,2.4vw,30px);font-stretch:108%}
+.way-n{color:#0058CC}
+.way-chat{background:var(--ink);color:#fff}
+.way-chat .way-n{color:#8FC0FF}
+.way-chat p,.way-chat .way-list{color:#DCE1E9}
+.way-list{display:grid;gap:8px;list-style:none;margin:2px 0 6px}
+.way-list li{position:relative;padding-left:26px;font-size:16px}
+.way-list li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+.way-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.way-alt{font-size:14px;color:var(--steel)}
+a.way-alt{color:var(--ink)}
+.way-chat .way-alt{color:#AEB6C2}
+.btn-chat{background:#fff;color:var(--ink);border:1.5px solid #fff}
+.btn-chat:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:860px){.ways{grid-template-columns:minmax(0,1fr)}.way-card{padding:24px}}
