@@ -217,7 +217,7 @@
     var checked = contact.querySelector('input[name="inquiry_type"]:checked');
     setType(checked ? checked.value : 'artwork');
     // A design price or plan picked on the artwork page (3 Dec 2026) starts the project description.
-    var plan = { '1-design': '1 design ($49)', '3-designs': '3 designs ($129)', 'brand-pack': 'the logo & brand pack ($149)', starter: 'the Starter monthly plan ($150/month)', growth: 'the Growth monthly plan ($350/month)', 'brand-partner': 'the Brand Partner monthly plan ($750/month)', custom: 'a custom design plan for my budget' }[params.get('plan')];
+    var plan = { custom: 'a custom design plan for my volume or monthly budget' }[params.get('plan')];
     var desc = document.getElementById('c-desc');
     if (plan && desc && !desc.value) desc.value = "I'm interested in " + plan + ". ";
 
