@@ -12,5 +12,11 @@ window.FIZEDGE_CONFIG = {
     storeUrl: 'https://coolprez.com'   // the Coolprez store (1 Dec 2026)
   },
   // Formspree form that receives contact + launch-list messages (from the old site)
-  formEndpoint: 'https://formspree.io/f/mgollpej'
+  formEndpoint: 'https://formspree.io/f/mgollpej',
+  // Live chat bubble (2 Dec 2026). Messages go to the team's inbox at staff.coolprez.com.
+  // enabled: false hides the bubble everywhere.
+  chat: {
+    enabled: true,
+    api: 'https://coolprez.com/api/chat-widget'
+  }
 };
