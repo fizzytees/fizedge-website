@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Bagel+Fat+One&amp;display=swap">
-<link rel="stylesheet" href="../../assets/css/site.css?v=14">
+<link rel="stylesheet" href="../../assets/css/site.css?v=15">
 <script src="../../assets/js/config.js?v=15" defer></script>
 <script src="../../assets/js/site.js?v=14" defer></script>
-<script src="../../assets/js/chat.js?v=1" defer></script>
+<script src="../../assets/js/chat.js?v=2" defer></script>
 </head>
 <body>
 <svg class="sprite" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -245,16 +245,16 @@
           <li><strong>Contact details:</strong> your name, email address and, if you give it, your business name.</li>
           <li><strong>Project details:</strong> what you tell us about your project, such as the print method, deadline and description, and any file links you share.</li>
           <li><strong>Your artwork and files:</strong> designs, logos, photos and other materials you send us for a project.</li>
-          <li><strong>Launch-list sign-ups:</strong> your email address, if you join the Coolprez launch list when it’s open.</li>
+          <li><strong>Launch-list sign-ups:</strong> your email address, if you joined the Coolprez launch list before the store opened. The list is now closed.</li>
           <li><strong>Emails:</strong> anything you choose to send us by email.</li>
-          <li><strong>Live chat:</strong> the username you choose, your messages, and your email address if you add one (see below).</li>
+          <li><strong>Live chat:</strong> your chat account (username, email address and password, or your Google sign-in) and your messages (see below).</li>
           <li><strong>Business records:</strong> quotes, invoices and payment records for work you buy from us.</li>
         </ul>
         <p>We don’t ask for sensitive personal information, and the website does not run analytics or advertising trackers.</p>
         <div id="chat" class="legal-callout">
-          <p><b>Live chat.</b> You can chat with our team without an account. You choose any username, so you don’t have to give your real name. Only you and our support team can see your chat.</p>
-          <p style="margin-top:10px">To let you come back to the same chat, your browser keeps a random key in its own storage on this site. It isn’t a cookie, it doesn’t track you, and it means nothing on its own; we store only a scrambled copy of it. If you clear your browser’s data, that browser can no longer open the chat, but you can still reach it from the link in any reply we email you.</p>
-          <p style="margin-top:10px">Adding an email address is optional. If you add one, we use it only to send you our replies to the chat when you’re away. To protect the chat from abuse, our systems also count requests from your internet address for up to two days, keeping only a scrambled copy of the address.</p>
+          <p><b>Live chat.</b> To chat with our team you sign in. You can create an account with a username, your email address and a password, or sign in with Google. Your chat account is a Coolprez account, run by FizEdge Projects, so the same account also works on coolprez.com. Only you and our support team can see your chats, and our team sees your username, not your password.</p>
+          <p style="margin-top:10px">We use your email address to confirm your account, to let you reset your password, and to send you our replies when you’re away from the chat. We don’t use it for marketing. Passwords are stored only in scrambled (hashed) form, so nobody, including us, can read them. If you sign in with Google, Google tells us your name and email address; we don’t get your Google password.</p>
+          <p style="margin-top:10px">To keep you signed in, your browser keeps your sign-in session in its own storage on this site. It isn’t a cookie and it doesn’t track you. Signing out in the chat removes it. To protect the chat from abuse, our systems also count requests from your internet address for up to two days, keeping only a scrambled copy of the address.</p>
         </div>
       </section>
 
@@ -262,7 +262,7 @@
         <ul>
           <li>To reply to your messages and chats, and to prepare quotes. We rely on your consent and on taking steps you’ve asked for before a contract.</li>
           <li>To deliver the work you’ve agreed to, including artwork, files, websites and stores. This is needed to perform our contract with you.</li>
-          <li>To send launch news about Coolprez, only if you’ve signed up. This is based on your consent, which you can withdraw at any time.</li>
+          <li>To tell people who joined the Coolprez launch list that the store is open, only if they signed up. This is based on consent, which you can withdraw at any time.</li>
           <li>To keep business and tax records, and to meet our legal obligations.</li>
           <li>To protect our business and our clients, for example against spam or misuse of the contact form.</li>
         </ul>
@@ -278,7 +278,7 @@
         <ul>
           <li><strong>Formspree</strong> delivers contact-form and launch-list messages to our inbox.</li>
           <li><strong>Our email provider</strong> stores our email correspondence.</li>
-          <li><strong>Our chat service</strong> runs on the same systems as our Coolprez store: <strong>Vercel</strong> hosts it, <strong>Supabase</strong> stores the chats, and <strong>Resend</strong> sends reply emails if you add your email address. Our support team answers chats from the same inbox as Coolprez’s.</li>
+          <li><strong>Our chat service</strong> runs on the same systems as our Coolprez store: <strong>Vercel</strong> hosts it, <strong>Supabase</strong> stores the chats, and <strong>Resend</strong> sends account and reply emails, and <strong>Google</strong> handles sign-in if you choose it. Our support team answers chats from the same inbox as Coolprez’s.</li>
           <li><strong>File-sharing services</strong> you choose, such as Google Drive, Dropbox or WeTransfer, when you send us a link.</li>
           <li><strong>GitHub Pages</strong> hosts this website, and <strong>Google Fonts</strong> serves its typefaces. Your browser connects to these services when you visit, which shares your IP address with them.</li>
           <li><strong>Payment providers</strong> process payments for work you buy from us.</li>
@@ -295,8 +295,9 @@
           <li><strong>Inquiries that don’t become projects:</strong> until we’ve finished handling your inquiry, plus a reasonable period in case you come back to us.</li>
           <li><strong>Project files and messages:</strong> for as long as we need them to deliver and support your project. You can ask us to delete your files once your project is complete.</li>
           <li><strong>Business and tax records:</strong> for as long as the law requires.</li>
-          <li><strong>Launch-list emails:</strong> until Coolprez launches or until you unsubscribe, whichever comes first.</li>
+          <li><strong>Launch-list emails:</strong> until we have told you Coolprez is open, or until you unsubscribe, whichever comes first.</li>
           <li><strong>Live chats:</strong> two years after the last message, then deleted. You can ask us to delete a chat sooner.</li>
+          <li><strong>Chat accounts:</strong> until you ask us to delete your account. It is a Coolprez account, so deleting it also removes it from coolprez.com.</li>
         </ul>
       </section>
 
@@ -319,7 +320,7 @@
 
       <section id="cookies"><h2><span class="n">10</span>Cookies</h2>
         <p>This website doesn’t set analytics, advertising or tracking cookies. If we ever add them, we’ll update this policy and ask for your consent where the law requires it.</p>
-        <p>If you use the live chat, your browser keeps the chat’s key and your username in its local storage on this site, only so you can come back to your chat (see <a href="#chat">Live chat</a>). The chat doesn’t set cookies.</p>
+        <p>If you use the live chat, your browser keeps your sign-in session in its local storage on this site, only so you stay signed in (see <a href="#chat">Live chat</a>). The chat doesn’t set cookies. If you sign in with Google, Google’s sign-in page may set its own cookies under Google’s policy.</p>
       </section>
 
       <section id="children"><h2><span class="n">11</span>Children</h2>
@@ -357,7 +358,7 @@
       </div>
       <div><h2>Company</h2><ul><li><a href="../../about/">About</a></li><li><a href="../../about/#team">Our team</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../contact/">Contact</a></li></ul></div>
       <div><h2>Service</h2><ul><li><a href="../../apparel-artwork/">Apparel &amp; Print Artwork</a></li><li><a href="../../contact/?type=artwork">Start a project</a></li></ul></div>
-      <div><h2>Our brands</h2><ul><li><a href="../../brands/coolprez/">Coolprez</a><span class="chip chip-cp" data-cp="chip">In development</span></li></ul></div>
+      <div><h2>Our brands</h2><ul><li><a href="../../brands/coolprez/">Coolprez</a><span class="chip chip-cp" data-cp="chip">Now online</span></li></ul></div>
     </div>
     <div class="legal-row">
       <p>FizEdge Projects operates through two registered companies: Fizedge Projects Ltd (Nigeria) and Fizedge Projects Inc. (Canada). Coolprez is an apparel brand developed by FizEdge Projects.</p>
