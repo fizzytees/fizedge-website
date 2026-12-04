@@ -216,6 +216,10 @@
     });
     var checked = contact.querySelector('input[name="inquiry_type"]:checked');
     setType(checked ? checked.value : 'artwork');
+    // A design price or plan picked on the artwork page (3 Dec 2026) starts the project description.
+    var plan = { custom: 'a custom design plan for my volume or monthly budget' }[params.get('plan')];
+    var desc = document.getElementById('c-desc');
+    if (plan && desc && !desc.value) desc.value = "I'm interested in " + plan + ". ";
 
 
     each('[data-pick]', function (a) {
