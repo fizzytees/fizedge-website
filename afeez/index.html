@@ -18,8 +18,8 @@
 <script>
 (async()=>{
   const fail=t=>{document.getElementById('m').textContent=t};
-  const k=location.hash.slice(1);
-  if(!/^[A-Za-z0-9]{8}$/.test(k)) return fail('This page needs its full private link. Please use the exact link you were sent.');
+  const h=location.hash.slice(1), k=h.slice(0,8);
+  if(!/^[A-Za-z0-9]{8}(-[a-z-]+)?$/.test(h)) return fail('This page needs its full private link. Please use the exact link you were sent.');
   try{
     const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(k),'PBKDF2',false,['deriveKey']);
     const salt=Uint8Array.from(atob('zPmOACcLbHIaLIxSlO02-w'.replace(/-/g,'+').replace(/_/g,'/')+'=='.slice(0,(4-'zPmOACcLbHIaLIxSlO02-w'.length%4)%4)),c=>c.charCodeAt(0));
