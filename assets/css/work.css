@@ -1,0 +1,20 @@
+/* Our Work page (work/). Builds on site.css tokens. */
+.work-intro .grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr)}
+.work-proof{position:relative;justify-self:center;width:min(100%,340px);border:1px solid var(--rule);background:var(--paper)}
+.work-proof video{width:100%;height:auto;aspect-ratio:9/16;background:#0d0a13}
+.work-proof figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-top:1px solid var(--rule);color:var(--steel)}
+.work-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.work-grid li{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.work-grid img{width:100%;aspect-ratio:900/1008;object-fit:cover;transition:transform .5s var(--ease)}
+.work-grid li:hover img{transform:scale(1.05)}
+.work-grid .cap{position:relative;display:grid;gap:2px;padding:14px 16px 16px;background:var(--paper);border-top:1px solid var(--rule)}
+.work-grid b{font-size:17px;font-weight:750;line-height:1.25}
+.work-grid .mono{color:var(--steel);font-size:11px}
+.work-note{margin-top:28px;color:var(--graphite);max-width:62ch}
+.work-videos{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.work-videos video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:var(--ink);border:1px solid var(--rule)}
+.work-videos h3{margin-top:16px;font-size:19px}
+.work-videos p{margin-top:6px;color:var(--graphite);font-size:15px;line-height:1.5}
+@media (max-width:1080px){.work-intro .grid{grid-template-columns:minmax(0,1fr)}.work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.work-videos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work-videos{gap:24px 14px}.work-grid .cap{padding:12px}.work-grid b{font-size:15px}.work-proof{width:min(100%,280px)}}
+@media (prefers-reduced-motion:reduce){.work-grid img{transition:none}.work-grid li:hover img{transform:none}}
