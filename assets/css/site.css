@@ -1258,3 +1258,27 @@ a.way-alt{color:var(--ink)}
 /* five menu links (6 Dec 2026): keep them on one line on narrow screens */
 .nav-link{white-space:nowrap}
 @media (max-width:1040px){.nav{gap:18px}.site-header .brand-name span{display:none}}
+
+/* Video production (7 Dec 2026): third pillar, home covers, four contact choices, longer menu */
+.pillars.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pillars.three .pillar{padding:30px}
+.pillars.three .pillar h3{font-size:27px}
+.playhead{animation:playhead 7s linear infinite alternate}
+@keyframes playhead{to{transform:translateX(330px)}}
+.vid-covers{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.vid-covers a{display:grid;gap:4px;color:var(--ink);text-decoration:none}
+.vid-covers img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--rule);margin-bottom:10px;transition:transform .45s var(--ease)}
+.vid-covers a:hover img{transform:translateY(-6px)}
+.vid-covers b{font-size:18px}
+.vid-covers span{color:var(--graphite);font-size:15px}
+.split-btns{display:flex;flex-wrap:wrap;gap:14px}
+.type-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:1240px){.nav{gap:20px}}
+@media (max-width:1080px){.pillars.three{grid-template-columns:minmax(0,1fr)}.pillars.three .pillar{min-height:0}}
+@media (max-width:860px){.type-cards{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.vid-covers{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
+@media (prefers-reduced-motion:reduce){.playhead{animation:none}.vid-covers img{transition:none}}
+/* Medium screens: the header button already leads to Contact, and Coolprez is on every page's footer */
+.site-header .brand{flex:none}
+@media (max-width:1120px){.nav{gap:18px}.nav-link[href$="contact/"]{display:none}}
+@media (max-width:940px){.nav{gap:16px}.nav-link[href$="brands/coolprez/"]{display:none}}
