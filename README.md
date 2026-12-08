@@ -1,6 +1,6 @@
 # FizEdge Projects website
 
-The new fizedge.com: an apparel company with two pillars, the **Apparel Artwork Service** and **Our Apparel Brands** (starting with Coolprez).
+The new fizedge.com: two services, **Apparel & Print Artwork** and **Video Production**, and **Our Apparel Brands** (starting with Coolprez).
 
 Plain HTML, CSS and JavaScript. No build step, no frameworks, no dependencies. It runs on GitHub Pages exactly like the old site.
 
@@ -10,6 +10,7 @@ Plain HTML, CSS and JavaScript. No build step, no frameworks, no dependencies. I
 |---|---|
 | `/` | `index.html` |
 | `/apparel-artwork/` | `apparel-artwork/index.html` |
+| `/video-production/` | `video-production/index.html` |
 | `/brands/coolprez/` | `brands/coolprez/index.html` |
 | `/about/` | `about/index.html` (founder, team, partners, company info) |
 | `/contact/` | `contact/index.html` (sends to Formspree) |

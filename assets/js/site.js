@@ -204,8 +204,8 @@
         var on = g.getAttribute('data-for-type') === type;
         g.hidden = !on; g.disabled = !on;
       });
-      if (submitLabel) submitLabel.textContent = type === 'artwork' ? 'Send project details' : 'Send message';
-      if (subject) subject.value = 'New website inquiry: ' + ({ artwork: 'Apparel project', coolprez: 'Coolprez', business: 'Business / partnership' }[type] || type);
+      if (submitLabel) submitLabel.textContent = type === 'artwork' || type === 'video' ? 'Send project details' : 'Send message';
+      if (subject) subject.value = 'New website inquiry: ' + ({ artwork: 'Artwork project', video: 'Video project', coolprez: 'Coolprez', business: 'Business / partnership' }[type] || type);
     };
     var params = new URLSearchParams(window.location.search);
     var pre = params.get('type');
