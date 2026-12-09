@@ -42,7 +42,7 @@
       elapsedMs: Date.now() - opened
     };
     if (body.kind === 'custom' && !(Number(String(body.budget).replace(/[$,\s]/g, '')) >= 49)) return fail('Enter a monthly budget of at least $49.');
-    if (String(body.work).trim().length < 10) return fail('Describe the jobs you need in a sentence or two.');
+    if (String(body.work).trim().length < 10) return fail('Describe the work you need in a sentence or two.');
     if (!body.name || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(body.email).trim())) return fail('Add your name and a work email we can reply to.');
     send.disabled = true;
     fetch(api, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
