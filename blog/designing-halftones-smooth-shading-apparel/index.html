@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Designing Halftones for Smooth Shading on Apparel | FizEdge Projects</title>
+<meta name="description" content="Learn how to prepare halftone gradients, adjust LPI settings, and compensate for dot gain to achieve smooth shading on screen printed and digital apparel.">
+<link rel="canonical" href="https://fizedge.com/blog/designing-halftones-smooth-shading-apparel/">
+<meta name="theme-color" content="#0E1116">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FizEdge Projects">
+<meta property="og:title" content="Designing Halftones for Smooth Shading on Apparel | FizEdge Projects">
+<meta property="og:description" content="Learn how to prepare halftone gradients, adjust LPI settings, and compensate for dot gain to achieve smooth shading on screen printed and digital apparel.">
+<meta property="og:url" content="https://fizedge.com/blog/designing-halftones-smooth-shading-apparel/">
+<meta property="og:image" content="https://fizedge.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Bagel+Fat+One&amp;display=swap">
+<link rel="stylesheet" href="../../assets/css/site.css?v=18">
+<script src="../../assets/js/config.js?v=15" defer></script>
+<script src="../../assets/js/site.js?v=16" defer></script>
+<script src="../../assets/js/chat.js?v=2" defer></script>
+<link rel="stylesheet" href="../../assets/css/blog.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Designing Halftones for Smooth Shading on Apparel","description":"Learn how to prepare halftone gradients, adjust LPI settings, and compensate for dot gain to achieve smooth shading on screen printed and digital apparel.","image":"https://fizedge.com/assets/img/og-image.jpg","datePublished":"2026-12-28T10:10:40.196Z","dateModified":"2026-12-28T10:10:40.196Z","mainEntityOfPage":"https://fizedge.com/blog/designing-halftones-smooth-shading-apparel/","author":{"@type":"Organization","name":"FizEdge Projects","url":"https://fizedge.com/"},"publisher":{"@type":"Organization","name":"FizEdge Projects","logo":{"@type":"ImageObject","url":"https://fizedge.com/assets/img/logo-128.webp"}}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../" aria-label="FizEdge Projects home">
+      <img src="../../assets/img/logo-128.webp" width="40" height="40" alt="">
+      <span class="brand-name"><b>FizEdge</b><span>Projects</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link" href="../../apparel-artwork/">Artwork Service</a>
+      <a class="nav-link" href="../../video-production/">Video Production</a>
+      <a class="nav-link" href="../../work/">Our Work</a>
+      <a class="nav-link" href="../../brands/coolprez/">Coolprez</a>
+      <a class="nav-link" href="../../about/">About</a>
+      <a class="nav-link" href="../../contact/">Contact</a>
+      <a class="btn btn-primary btn-sm header-cta" href="../../contact/?type=artwork">Start a project <span class="arr" aria-hidden="true">→</span></a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="label">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="wrap" aria-label="Mobile">
+      <a class="m-link" href="../../apparel-artwork/">Artwork Service</a>
+      <a class="m-link" href="../../video-production/">Video Production</a>
+      <a class="m-link" href="../../work/">Our Work</a>
+      <a class="m-link" href="../../brands/coolprez/">Coolprez</a>
+      <a class="m-link" href="../../about/">About</a>
+      <a class="m-link" href="../../contact/">Contact</a>
+      <a class="btn btn-primary" href="../../contact/?type=artwork">Start a project <span class="arr" aria-hidden="true">→</span></a>
+      <p class="mono">244project@fizedge.com</p>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+  <header class="wrap post-head">
+    <p class="mono eyebrow"><a href="../">Blog</a> · <time datetime="2026-12-28T10:10:40.196Z">December 28, 2026</time></p>
+    <h1 class="post-title">Designing Halftones for Smooth Shading on Apparel</h1>
+    <p class="lede">Learn how to prepare halftone gradients, adjust LPI settings, and compensate for dot gain to achieve smooth shading on screen printed and digital apparel.</p>
+  </header>
+  <div class="wrap">
+    <div class="prose post-body">
+<p>Gradients and soft shading bring depth, dimension, and realism to apparel graphics. However, translating a smooth digital gradient onto fabric can be tricky. Without proper setup, subtle digital shading often turns into muddy patches, harsh tone jumps, or lost highlight details on the final garment. Halftone screens solve this problem by converting continuous shading into tiny, spaced dots that mimic smooth color transitions. Successfully preparing halftones requires a solid grasp of resolution, line screen frequency, and fabric ink behavior. Here is how to design and set up halftones for clean, smooth shading across screen printing and digital apparel print methods.</p><h2>Understanding Halftones and Garment Shading</h2><p>Halftones work by varying the size or density of ink dots to create the optical illusion of continuous shading. In traditional screen printing, where physical ink is pressed through mesh screens, a single ink color cannot vary in opacity. Halftone dots allow a single screen and one ink color to display a full range of tones, from subtle highlights to deep shadows.</p><p>Digital apparel printing methods like Direct-to-Film (DTF) and Direct-to-Garment (DTG) use microscopic ink droplets to print full-color graphics. While digital printers handle gradients natively, adding custom halftone patterns directly to artwork files is a common technique. Halftoning in digital artwork can create vintage aesthetics, improve garment breathability, reduce heavy ink buildup on dark shirts, and give designers exact control over how edges fade into fabric.</p><p>Soft shading on garments requires careful artwork preparation because fabric behaves differently than paper. Textiles absorb liquid ink, causing ink dots to spread during printing and heat curing. If artwork is not properly adjusted, delicate halftone dots in highlight areas may disappear entirely, while dense dots in shadow areas merge into solid blocks of dark ink.</p><h2>Choosing the Right Lines Per Inch for Your Print Method</h2><p>Lines Per Inch (LPI) refers to the frequency of halftone dot rows within a single linear inch. A higher LPI value results in smaller, closer dots, producing finer detail and smoother visual gradients. However, printing higher LPI halftones requires tighter mesh screens, higher image resolution, and precise printing equipment.</p><p>Selecting the correct LPI depends on your chosen print method, garment fabric, and screen setup:</p><ul><li><strong>Screen Printing on Standard Cotton:</strong> Most commercial print shops use an LPI between 45 and 55 for standard t-shirt graphics. Fine detail work on smooth cotton with high mesh screens can reach 60 to 65 LPI, while heavier fleece or low-mesh prints usually perform best around 35 to 45 LPI.</li><li><strong>The Screen Mesh Rule of Thumb:</strong> In screen printing, a reliable rule is to divide your screen mesh count by 4 or 5 to find the maximum recommended LPI. For example, if your printer uses a 230 mesh screen, dividing 230 by 4.5 gives roughly 50 LPI. Setting your LPI higher than this rule allows dots to fall between mesh threads, causing inconsistent print quality.</li><li><strong>DTF and DTG Printing:</strong> RIP software for digital printers automatically handles halftoning for standard graphics. However, if you are embedding decorative halftone shading directly into your vector artwork, target 30 to 50 LPI. This range ensures individual dots remain crisp and readable without interfering with the digital printer's internal dot rasterization.</li></ul><h2>Managing Dot Gain to Prevent Muddy Prints</h2><p>Dot gain occurs when wet ink expands as it transfers onto fabric and cures under heat press or conveyor dryers. A halftone dot that measures 50 percent coverage in your digital graphics file may expand to 60 or 65 percent coverage on a printed shirt. This expansion darkens midtones and compresses dark shadow areas, resulting in muddy, over-saturated graphics.</p><p>To keep your shading clear and prevent dot gain from destroying midtone contrast, apply these artwork adjustments:</p><ul><li><strong>Trim Highlight Tones:</strong> Tiny halftone dots under 5 percent coverage rarely hold up during screen burning or ink transfer. They either wash out completely or print sporadically. Start your soft gradients around 5 to 8 percent coverage rather than fading down to 1 percent.</li><li><strong>Cap Shadow Tones:</strong> Halftone coverage above 80 to 85 percent will almost always fill in completely on fabric due to dot gain. Cap your darkest gradient values between 80 and 85 percent to leave micro-gaps between dots, preserving definition in deep shadows.</li><li><strong>Adjust Tone Curves in Software:</strong> Compensate for physical ink spread by pulling down the midtones in your graphics software using tone curves. Decreasing a 50 percent tone value to 40 percent in your file prep allows the physical dot gain on fabric to bring the printed tone back to an accurate 50 percent visual shade.</li></ul><h2>Preparing Gradients in Design Software</h2><p>Building clean halftone gradients starts with proper digital artwork setup. Flaws or compression artifacts in source files become magnified once halftone screens are applied.</p><ol><li><strong>Work at Full Scale and High Resolution:</strong> Always create and edit artwork at 100 percent of the final physical print size. Raster graphics should be at least 300 DPI, or constructed entirely as scalable vectors. Converting low-resolution files into halftones creates pixelated, jagged dot edges.</li><li><strong>Select Appropriate Dot Shapes:</strong> Round dots are the most common shape for general apparel shading. Elliptical dot shapes are another great choice for smooth gradients, as they connect gradually across long axes, reducing visible tone jumps in 40 to 60 percent midtones.</li><li><strong>Set Correct Screen Angles:</strong> Single-color halftones are traditionally set at a 45-degree angle, which is visually natural to the eye. When separating multi-color halftone artwork, rotate the screen angle for each color by 15 to 30 degrees (for example, setting colors at 15, 45, and 75 degrees). Proper angle separation prevents moiré patterns, which are distracting wavy visual artifacts.</li><li><strong>Clean Up Vignette Edges:</strong> Soft shading that fades out into raw shirt fabric needs deliberate termination points. Either hard-cut your gradient at your minimum dot percentage or frame the artwork so the fade looks intentional rather than like an accidental file cut-off.</li></ol><h2>Adjusting Halftones for Screen Print vs Digital Prints</h2><p>The technical steps for file preparation vary depending on whether your job is destined for traditional screen printing or digital heat transfers.</p><p>For screen printing separations, halftones must be split into dedicated spot color channels. Output these channels at full scale as clean vector paths or high-resolution 1200 DPI bitmap files. If your design prints on dark garments, make sure soft halftone areas on upper color layers are properly backed by underbase white screens, or adjust knockout settings so dark shirt fabric does not distort tone balance.</p><p>For DTF and DTG printing, smooth digital gradients fading into black or colored shirt fabric can present unique challenges. Digital white underbases can extend slightly past color edges, creating faint white rings around soft fades. Converting soft outer fades into clean, spaced-out halftone dots eliminates edge bleed while preserving a soft visual transition on dark shirts.</p><h2>Common Halftone Mistakes to Avoid</h2><p>Avoid these common artwork pitfalls to ensure your halftone prints turn out sharp and vibrant:</p><ul><li><strong>Moiré Patterns:</strong> Overlapping halftone grids at incorrect angles creates unwanted grid patterns. Always verify screen angles and dot frequencies before sending final files to print.</li><li><strong>Using Low-Resolution Source Files:</strong> Applying halftones to blurry screenshots or low-res JPEGs produces distorted dots. Always use high-resolution files or clean vector recreations.</li><li><strong>Ignoring Garment Color:</strong> Halftones designed for white fabrics will not render the same way on black, heather, or colored shirts. Factor in garment color when setting underbases and transparency knockouts.</li></ul><h2>Get Print-Ready Halftone Artwork with FizEdge</h2><p>Setting up halftones for soft garment shading requires precise balance between dot gain compensation, LPI settings, and print method technical specs. Whether you need custom streetwear graphics, vector recreations of existing designs, or technical color separations for screen printing and DTF, FizEdge designs and prepares print-ready artwork that prints cleanly.</p><p>FizEdge serves apparel brands, print shop owners, merch and print-on-demand sellers, and creators across the United States and Canada. Every project is prepared to exact specifications for DTF, DTG, screen print, sublimation, or vinyl, delivered in file formats including AI, PDF, EPS, SVG, and PNG.</p><p>If you prefer a complete apparel solution, you can also order printed shirts through <a href="https://fizedge.com/brands/coolprez/">Coolprez</a>, FizEdge's own apparel brand, where design work is included for free and shirts ship across the US and Canada. To get expert artwork prep for your next print run, explore our <a href="https://fizedge.com/apparel-artwork/">apparel artwork services</a> or <a href="https://fizedge.com/contact/">start a project with FizEdge</a>.</p>
+    </div>
+    <aside class="post-cta">
+      <p class="mono">Need print-ready artwork?</p>
+      <p>Send us what you have and we will tell you what it needs, with a quote before any work starts.</p>
+      <a class="btn btn-primary" href="../../contact/?type=artwork">Start a project <span class="arr" aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div style="display:grid;gap:18px;align-content:start">
+        <a class="brand" href="../../" aria-label="FizEdge Projects home"><img src="../../assets/img/logo-128.webp" width="40" height="40" alt=""><span class="brand-name"><b>FizEdge</b><span>Projects</span></span></a>
+        <p style="max-width:36ch">Print-ready artwork, video production, and apparel brands of our own.</p>
+      </div>
+      <div><h2>Company</h2><ul><li><a href="../../about/">About</a></li><li><a href="../../about/#team">Our team</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../contact/">Contact</a></li></ul></div>
+      <div><h2>Services</h2><ul><li><a href="../../apparel-artwork/">Apparel &amp; Print Artwork</a></li><li><a href="../../video-production/">Video Production</a></li><li><a href="../../work/">Our work</a></li><li><a href="../../contact/?type=artwork">Start a project</a></li></ul></div>
+      <div><h2>Our brands</h2><ul><li><a href="../../brands/coolprez/">Coolprez</a><span class="chip chip-cp" data-cp="chip">Now online</span></li></ul></div>
+    </div>
+    <div class="legal-row">
+      <p>FizEdge Projects is operated by Fizedge Projects Inc., a Canadian corporation. Coolprez is an apparel brand developed by FizEdge Projects.</p>
+      <div class="links"><a href="../../faq/">FAQ</a><a href="../../legal/privacy/">Privacy Policy</a><a href="../../legal/terms/">Terms &amp; Conditions</a><span>© 2026 FizEdge Projects</span></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
