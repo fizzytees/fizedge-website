@@ -18,5 +18,10 @@ window.FIZEDGE_CONFIG = {
   chat: {
     enabled: true,
     api: 'https://coolprez.com/api/chat-widget'
+  },
+  // Monthly design plans (9 Dec 2026): requests join the one queue in the Coolprez admin,
+  // tagged fizedge.com, and are answered from afeez@fizedge.com.
+  designPlans: {
+    api: 'https://coolprez.com/api/design-plans'
   }
 };
